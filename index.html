@@ -1,0 +1,111 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>StudyMate - Study Planner</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <h1>📚 StudyMate</h1>
+        <p>Your Personal Study Planner</p>
+    </header>
+
+    <nav>
+        <a href="#dashboard">Dashboard</a>
+        <a href="#subjects">Subjects</a>
+        <a href="#tasks">Tasks</a>
+        <a href="#timetable">Timetable</a>
+        <a href="#exam">Exam Countdown</a>
+    </nav>
+
+    <main>
+        <section id="dashboard" class="welcome">
+            <h2>Welcome to StudyMate! 👋</h2>
+            <p>Plan your studies, manage your time and achieve your goals.</p>
+        </section>
+
+        <section class="stats">
+            <div class="card">
+                <h3>Total Subjects</h3>
+                <p id="subjectCount">0</p>
+            </div>
+
+            <div class="card">
+                <h3>Total Tasks</h3>
+                <p id="taskCount">0</p>
+            </div>
+
+            <div class="card">
+                <h3>Completed Tasks</h3>
+                <p id="completedCount">0</p>
+            </div>
+        </section>
+
+        <section id="subjects" class="section">
+            <h2>📖 My Subjects</h2>
+            <input type="text" id="subjectInput"
+                placeholder="Enter subject name">
+            <button onclick="addSubject()">Add Subject</button>
+            <ul id="subjectList"></ul>
+        </section>
+
+        <section id="tasks" class="section">
+            <h2>📝 My Study Tasks</h2>
+
+            <input type="text" id="taskInput"
+                placeholder="Enter your task">
+
+            <input type="date" id="taskDate">
+
+            <button onclick="addTask()">Add Task</button>
+
+            <ul id="taskList"></ul>
+        </section>
+
+        <section id="timetable" class="section">
+            <h2>⏰ Study Timetable</h2>
+
+            <input type="time" id="studyTime">
+            <input type="text" id="studySubject"
+                placeholder="Enter subject">
+
+            <button onclick="addSchedule()">Add Schedule</button>
+
+            <ul id="scheduleList"></ul>
+        </section>
+
+        <section id="exam" class="section">
+            <h2>🎯 Exam Countdown</h2>
+
+            <input type="text" id="examName"
+                placeholder="Enter exam name">
+
+            <input type="date" id="examDate">
+
+            <button onclick="addExam()">Set Exam</button>
+
+            <div id="examResult"></div>
+        </section>
+
+        <section class="section">
+            <h2>📊 Study Progress</h2>
+            <p id="progressText">0% Completed</p>
+
+            <div class="progress-container">
+                <div id="progressBar"></div>
+            </div>
+        </section>
+
+    </main>
+
+    <footer>
+        <p>© 2026 StudyMate | Study Smart, Achieve More!</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
